@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendar Cita | VETPATROL</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <nav class="menu">
+    <a href="index.html">Inicio</a>
+    <a href="mascotas.html">Mis Mascotas</a>
+    <a href="nosotros.html">Sobre Nosotros</a>
+    <a href="servicios.html">Servicios y Precios</a>
+    <a href="citas.html" class="activo">Agendar Cita</a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+
+  <main>
+    <section id="citas">
+      <h1>Agenda tu cita</h1>
+      <p style="text-align:center;">La salud de tu mascota es nuestra prioridad.</p>
+
+      <form class="formulario">
+        <label for="nombre">Nombre del dueño:</label>
+        <input type="text" id="nombre" placeholder="Escribe tu nombre" required>
+
+        <label for="mascota">Nombre de la mascota:</label>
+        <input type="text" id="mascota" placeholder="Nombre de tu mascota" required>
+
+        <label for="servicio">Servicio:</label>
+        <select id="servicio" required>
+          <option value="">Selecciona un servicio</option>
+          <option>Consulta general</option>
+          <option>Vacunación</option>
+          <option>Estética</option>
+          <option>Desparasitación</option>
+        </select>
+
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" required>
+
+        <label for="hora">Hora:</label>
+        <input type="time" id="hora" required>
+
+        <button type="submit">Solicitar cita</button>
+      </form>
+    </section>
+  </main>
+
+</body>
+</html>
